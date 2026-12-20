@@ -1,0 +1,13 @@
+{
+  "app": "Velora",
+  "version": "2.6",
+  "versionCode": 3,
+  "minimumVersion": 1,
+  "downloadUrl": "https://github.com/avion-developer/avion-velora-updates/releases/latest/download/Velora.apk",
+  "changelog": [
+    "Vylepšený design",
+    "Opravené chyby",
+    "Nové funkce"
+  ],
+  "forceUpdate": false
+}
