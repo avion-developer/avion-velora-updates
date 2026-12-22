@@ -1,13 +1,15 @@
+
 {
   "app": "Velora",
-  "version": "2.6",
-  "versionCode": 3,
+  "version": "3.0",
+  "versionCode": 4,
   "minimumVersion": 1,
   "downloadUrl": "https://github.com/avion-developer/avion-velora-updates/releases/latest/download/Velora.apk",
   "changelog": [
+    "Nový tmavý režim",
+    "Opravený Liquid Glass motiv",
     "Vylepšený design",
-    "Opravené chyby",
-    "Nové funkce"
+    "Opravy chyb a optimalizace"
   ],
   "forceUpdate": false
 }
