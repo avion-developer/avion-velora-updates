@@ -1,7 +1,7 @@
 {
   "app": "Velora",
   "version": "3.2b",
-  "versionCode": 5.1,
+  "versionCode": 6,
   "minimumVersion": 1,
   "downloadUrl": "https://github.com/avion-developer/avion-velora-updates/releases/download/v3.2b/Velora-3.2b.apk",
   "changelog": [
