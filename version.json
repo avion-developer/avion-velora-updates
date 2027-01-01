@@ -1,15 +1,13 @@
 {
   "app": "Velora",
-  "version": "4",
-  "versionCode": 7,
+  "version": "4.2",
+  "versionCode": 8,
   "minimumVersion": 1,
-  "downloadUrl": "https://github.com/avion-developer/avion-velora-updates/releases/download/v4.0/Velora4.apk",
+  "downloadUrl": "https://github.com/avion-developer/avion-velora-updates/releases/download/v4.2/Velora4.2.apk",
   "changelog": [
-    "Nový tmavý režim",
-    "Opravený Liquid Glass motiv",
-    "Vylepšený design",
-    "Opravy chyb a optimalizace",
-    "Nové aktualizování stránky"
+    "Automatické stahování aktualizací",
+    "Ukládání balíků do složky Stažené",
+    "Zahájení stahování na pozadí"
   ],
   "forceUpdate": false
 }
